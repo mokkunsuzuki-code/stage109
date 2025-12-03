@@ -1,0 +1,23 @@
+# SPEC-109 – QSP-108 Network Integration Specification  
+Version: 1.0  
+Author: Motoohiro Suzuki  
+Year: 2025
+
+---
+
+# 1. Overview
+
+Stage109 は、Stage108 で完成した量子安全暗号プロトコル **QSP-108**（HKDF-SHA256 + AES-256-GCM）を  
+**TCP ソケット通信に統合したネットワーク層仕様**である。
+
+目的：
+
+- QSP-108 の暗号データを安全かつ簡潔に送受信する仕組みを定義する  
+- サーバー／クライアントの役割・処理手順を明確化  
+- JSON ベースの暗号メッセージ構造を標準化  
+- 今後の Stage110+（ファイル暗号化、QS-TLS 統合）に備えた基礎を作る
+
+---
+
+# 2. System Architecture
+
